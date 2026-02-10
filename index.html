@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <title>Uber Lite Clone</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app-container">
+    <div id="map"></div>
+
+    <div class="bottom-sheet">
+      <div class="handle"></div>
+      
+      <header>
+        <h1>Where to?</h1>
+      </header>
+
+      <div class="ride-form">
+        <div class="input-group">
+          <div class="input-wrapper">
+            <span class="dot pickup-dot"></span>
+            <input type="text" id="pickup" placeholder="Current Location" value="10 Downing St, London">
+          </div>
+          <div class="input-wrapper">
+            <span class="dot dest-dot"></span>
+            <input type="text" id="destination" placeholder="Enter destination">
+          </div>
+        </div>
+
+        <div class="car-selection">
+          <div class="car active" data-car="UberX" data-price="12.50">
+            <span class="emoji">🚗</span>
+            <div class="car-info">
+              <span class="name">UberX</span>
+              <span class="time">4 min away</span>
+            </div>
+            <span class="price">MWK12.50</span>
+          </div>
+          
+          <div class="car" data-car="UberXL" data-price="18.20">
+            <span class="emoji">🚐</span>
+            <div class="car-info">
+              <span class="name">UberXL</span>
+              <span class="time">7 min away</span>
+            </div>
+            <span class="price">MWK18.20</span>
+          </div>
+
+          <div class="car" data-car="UberBlack" data-price="35.00">
+            <span class="emoji">🕶️</span>
+            <div class="car-info">
+              <span class="name">UberBlack</span>
+              <span class="time">10 min away</span>
+            </div>
+            <span class="price">MWK35.00</span>
+          </div>
+        </div>
+
+        <button id="requestRide" class="btn-primary">Confirm UberX</button>
+      </div>
+
+      <div class="status-pill" id="status">
+        Tap confirm to find a driver
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

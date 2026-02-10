@@ -1,0 +1,134 @@
+:root {
+  --primary-black: #000000;
+  --uber-blue: #276ef1;
+  --bg-gray: #f6f6f6;
+  --shadow: 0 -4px 20px rgba(0,0,0,0.1);
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow: hidden;
+}
+
+.app-container {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Map Style */
+#map {
+  flex: 1;
+  width: 100%;
+  z-index: 1;
+}
+
+/* Bottom Sheet */
+.bottom-sheet {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  padding: 16px 20px 30px;
+  border-radius: 20px 20px 0 0;
+  box-shadow: var(--shadow);
+  z-index: 1000; /* Above the map */
+}
+
+.handle {
+  width: 40px;
+  height: 4px;
+  background: #e2e2e2;
+  border-radius: 2px;
+  margin: 0 auto 15px;
+}
+
+h1 { font-size: 1.1rem; margin: 0 0 15px; font-weight: 600; }
+
+/* Input Styling */
+.input-group {
+  background: #f3f3f3;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  padding: 5px 0;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  margin-right: 12px;
+}
+.pickup-dot { background: #276ef1; border-radius: 50%; }
+.dest-dot { background: black; }
+
+input {
+  border: none;
+  background: transparent;
+  width: 100%;
+  padding: 8px;
+  font-size: 1rem;
+  outline: none;
+}
+
+/* Car List */
+.car-selection {
+  margin: 15px 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.car {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: 0.2s;
+}
+
+.car.active {
+  background: #f0f0f0;
+  border-color: black;
+}
+
+.car-info { flex: 1; margin-left: 12px; }
+.car-info .name { font-weight: 600; display: block; }
+.car-info .time { font-size: 0.8rem; color: #666; }
+.car .price { font-weight: 600; }
+
+/* Action Button */
+.btn-primary {
+  width: 100%;
+  padding: 16px;
+  background: var(--primary-black);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.status-pill {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* Driver Icon Animation */
+.driver-icon {
+  font-size: 24px;
+  transition: all 2s ease-in-out;
+}
